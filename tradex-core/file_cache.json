@@ -3148,5 +3148,23 @@
     "sha256": "f3a96a1eb75004801454a5ebebf7f4c8e8fef246c5006d723e4e2c5e2cec8cce",
     "url": "https://github.com/zeevaro/tradex-core/releases/download/v6.0.1/tradex_core-6.0.1.tar.gz",
     "version": "6.0.1"
+  },
+  "tradex_core-6.1.0-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/tradex-core/releases/assets/816251080",
+    "file_type": "whl",
+    "filename": "tradex_core-6.1.0-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "803e20dc27697f0141c4c8f321741d10bea713281f51845dd125bf508da7abfb",
+    "url": "https://github.com/zeevaro/tradex-core/releases/download/v6.1.0/tradex_core-6.1.0-py3-none-any.whl",
+    "version": "6.1.0"
+  },
+  "tradex_core-6.1.0.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/tradex-core/releases/assets/816251086",
+    "file_type": "sdist",
+    "filename": "tradex_core-6.1.0.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "3ad63210ca55829d7a4ce3e41e9a78dad5793ffb1923557082dd16788cde5412",
+    "url": "https://github.com/zeevaro/tradex-core/releases/download/v6.1.0/tradex_core-6.1.0.tar.gz",
+    "version": "6.1.0"
   }
 }
