@@ -950,5 +950,13 @@
     "sha256": "4aa65a5c7bf2286edbeaf93cf13731c3dcd20982b48a99b175a8a9a5fae009d2",
     "url": "https://github.com/zeevaro/tradex/releases/download/contracts-v4.0.9/tradex-contracts-4.0.9.tgz",
     "version": "4.0.9"
+  },
+  "tradex-contracts-4.1.0.tgz": {
+    "api_url": "https://api.github.com/repos/zeevaro/tradex/releases/assets/833409630",
+    "file_type": "tgz",
+    "filename": "tradex-contracts-4.1.0.tgz",
+    "sha256": "d5253c4340700805186f2384f882701dc40633f145096db85faaac241a6a9c2b",
+    "url": "https://github.com/zeevaro/tradex/releases/download/contracts-v4.1.0/tradex-contracts-4.1.0.tgz",
+    "version": "4.1.0"
   }
 }
