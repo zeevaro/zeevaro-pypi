@@ -502,5 +502,23 @@
     "sha256": "14ea88d94abe103ca0527b6dfc12945db079822c33bb67b8dd068a021994e569",
     "url": "https://github.com/zeevaro/zeevaro-auth/releases/download/v2.4.1/zeevaro_auth-2.4.1.tar.gz",
     "version": "2.4.1"
+  },
+  "zeevaro_auth-2.4.2-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-auth/releases/assets/833191478",
+    "file_type": "whl",
+    "filename": "zeevaro_auth-2.4.2-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "bd10f993a4acc95a700e2a215a8546eb6299d52de01cff2f7b8244859cfe879a",
+    "url": "https://github.com/zeevaro/zeevaro-auth/releases/download/v2.4.2/zeevaro_auth-2.4.2-py3-none-any.whl",
+    "version": "2.4.2"
+  },
+  "zeevaro_auth-2.4.2.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-auth/releases/assets/833191485",
+    "file_type": "sdist",
+    "filename": "zeevaro_auth-2.4.2.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "51a088876c24d2aadfed9f5be16d873646a9be18da9ec184c74bb97faa845d02",
+    "url": "https://github.com/zeevaro/zeevaro-auth/releases/download/v2.4.2/zeevaro_auth-2.4.2.tar.gz",
+    "version": "2.4.2"
   }
 }
