@@ -1,0 +1,20 @@
+{
+  "zeevaro_build-0.1.0-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-build/releases/assets/860920180",
+    "file_type": "whl",
+    "filename": "zeevaro_build-0.1.0-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "4012ecc15b67500e4b60235c6007a94cb2532923b9f219ab295df9a1032d964f",
+    "url": "https://github.com/zeevaro/zeevaro-build/releases/download/v0.1.0/zeevaro_build-0.1.0-py3-none-any.whl",
+    "version": "0.1.0"
+  },
+  "zeevaro_build-0.1.0.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-build/releases/assets/860920189",
+    "file_type": "sdist",
+    "filename": "zeevaro_build-0.1.0.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "48445bc964031ec89cc8698298c98c4a5e40b47291b215a8ecc93e2bcafb8006",
+    "url": "https://github.com/zeevaro/zeevaro-build/releases/download/v0.1.0/zeevaro_build-0.1.0.tar.gz",
+    "version": "0.1.0"
+  }
+}
