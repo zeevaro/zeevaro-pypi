@@ -52,5 +52,19 @@
     "ecosystem": "pypi",
     "requires_python": ">=3.12",
     "tag_prefix": "v"
+  },
+  {
+    "repo": "zeevaro/zeevaro-build",
+    "package_name": "zeevaro-build",
+    "ecosystem": "pypi",
+    "requires_python": ">=3.12",
+    "tag_prefix": "v"
+  },
+  {
+    "repo": "zeevaro/zeevaro-build",
+    "package_name": "zeevaro-build-contract",
+    "ecosystem": "pypi",
+    "requires_python": ">=3.12",
+    "tag_prefix": "contract-v"
   }
 ]
