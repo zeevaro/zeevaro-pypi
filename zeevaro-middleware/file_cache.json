@@ -395,6 +395,24 @@
     "url": "https://github.com/zeevaro/zeevaro-middleware/releases/download/v3.1.0/zeevaro_middleware-3.1.0.tar.gz",
     "version": "3.1.0"
   },
+  "zeevaro_middleware-3.2.0-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-middleware/releases/assets/905782652",
+    "file_type": "whl",
+    "filename": "zeevaro_middleware-3.2.0-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "6aaea9ea273a39308e360fa139b9d62e976600a78cef6b43a2e89448692de0bd",
+    "url": "https://github.com/zeevaro/zeevaro-middleware/releases/download/v3.2.0/zeevaro_middleware-3.2.0-py3-none-any.whl",
+    "version": "3.2.0"
+  },
+  "zeevaro_middleware-3.2.0.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-middleware/releases/assets/905782653",
+    "file_type": "sdist",
+    "filename": "zeevaro_middleware-3.2.0.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "3ee6bc5ef4492ad778bca3de306ba880aaf7af7d2298ec9cb965621312444b9d",
+    "url": "https://github.com/zeevaro/zeevaro-middleware/releases/download/v3.2.0/zeevaro_middleware-3.2.0.tar.gz",
+    "version": "3.2.0"
+  },
   "zeevaro_middleware_python_sdk-1.0.0-py3-none-any.whl": {
     "api_url": "https://api.github.com/repos/zeevaro/zeevaro-middleware/releases/assets/422551138",
     "file_type": "whl",
