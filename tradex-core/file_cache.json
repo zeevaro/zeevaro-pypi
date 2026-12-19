@@ -3400,5 +3400,23 @@
     "sha256": "41fca60f1854ca8618ff634ed8bee9ed2c0593ff94f8b7eeab4db5cdefa27e16",
     "url": "https://github.com/zeevaro/tradex-core/releases/download/v7.3.1/tradex_core-7.3.1.tar.gz",
     "version": "7.3.1"
+  },
+  "tradex_core-7.3.2-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/tradex-core/releases/assets/907309144",
+    "file_type": "whl",
+    "filename": "tradex_core-7.3.2-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "9448069fa630a6210333e55d41ed3499ee94f198bd542d0fbc65ec0e5d2ec486",
+    "url": "https://github.com/zeevaro/tradex-core/releases/download/v7.3.2/tradex_core-7.3.2-py3-none-any.whl",
+    "version": "7.3.2"
+  },
+  "tradex_core-7.3.2.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/tradex-core/releases/assets/907309149",
+    "file_type": "sdist",
+    "filename": "tradex_core-7.3.2.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "b1646a401e3006188185111ca75fde2a182fec980288750846acce7b47ac1920",
+    "url": "https://github.com/zeevaro/tradex-core/releases/download/v7.3.2/tradex_core-7.3.2.tar.gz",
+    "version": "7.3.2"
   }
 }
