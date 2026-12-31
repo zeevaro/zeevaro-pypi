@@ -142,5 +142,23 @@
     "sha256": "6b9b85c029c4b7aa9a142bbbb63d8b221841e1bf434ba47887d691039cf8f68e",
     "url": "https://github.com/zeevaro/zeevaro-documentation/releases/download/v2.0.1/zeevaro_documentation-2.0.1.tar.gz",
     "version": "2.0.1"
+  },
+  "zeevaro_documentation-3.0.0-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-documentation/releases/assets/976035714",
+    "file_type": "whl",
+    "filename": "zeevaro_documentation-3.0.0-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "3232875d502b7612d76dfd678db35bf7d46c6798fc9a8bf2dc031c5dcc91fa34",
+    "url": "https://github.com/zeevaro/zeevaro-documentation/releases/download/v3.0.0/zeevaro_documentation-3.0.0-py3-none-any.whl",
+    "version": "3.0.0"
+  },
+  "zeevaro_documentation-3.0.0.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-documentation/releases/assets/976035716",
+    "file_type": "sdist",
+    "filename": "zeevaro_documentation-3.0.0.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "f49ec84d202a454b2aa196f85706e485a928679e7509e5089cd4cf6c368d7953",
+    "url": "https://github.com/zeevaro/zeevaro-documentation/releases/download/v3.0.0/zeevaro_documentation-3.0.0.tar.gz",
+    "version": "3.0.0"
   }
 }
