@@ -953,6 +953,24 @@
     "url": "https://github.com/zeevaro/tradex-core/releases/download/v10.0.0/tradex_core-10.0.0.tar.gz",
     "version": "10.0.0"
   },
+  "tradex_core-10.1.0-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/tradex-core/releases/assets/976180283",
+    "file_type": "whl",
+    "filename": "tradex_core-10.1.0-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "3cc73ca265976d07c752134abbb9e3a6ce3698405bd62f8e0b695bc7cb0bd9e9",
+    "url": "https://github.com/zeevaro/tradex-core/releases/download/v10.1.0/tradex_core-10.1.0-py3-none-any.whl",
+    "version": "10.1.0"
+  },
+  "tradex_core-10.1.0.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/tradex-core/releases/assets/976180278",
+    "file_type": "sdist",
+    "filename": "tradex_core-10.1.0.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "c8c1bbb6b9d937ff06318f564b29f2f331e247add07c185d8886bb2defc57d4e",
+    "url": "https://github.com/zeevaro/tradex-core/releases/download/v10.1.0/tradex_core-10.1.0.tar.gz",
+    "version": "10.1.0"
+  },
   "tradex_core-2.0.0-py3-none-any.whl": {
     "api_url": "https://api.github.com/repos/zeevaro/tradex-core/releases/assets/472207895",
     "file_type": "whl",
