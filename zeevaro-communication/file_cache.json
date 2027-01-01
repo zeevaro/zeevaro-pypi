@@ -286,5 +286,23 @@
     "sha256": "46b4f622eb5f87bbfdb674b4675dd8d1b3f1c21e6c4f1d1aa571930c07f1b05e",
     "url": "https://github.com/zeevaro/zeevaro-communication/releases/download/v2.8.0/zeevaro_communication-2.8.0.tar.gz",
     "version": "2.8.0"
+  },
+  "zeevaro_communication-2.9.1-py3-none-any.whl": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-communication/releases/assets/983122595",
+    "file_type": "whl",
+    "filename": "zeevaro_communication-2.9.1-py3-none-any.whl",
+    "requires_python": ">=3.12",
+    "sha256": "9102b107c1cf97e5a7f3ec2d43e3c602f82c91b2618033de36e3dc536631b6ab",
+    "url": "https://github.com/zeevaro/zeevaro-communication/releases/download/v2.9.1/zeevaro_communication-2.9.1-py3-none-any.whl",
+    "version": "2.9.1"
+  },
+  "zeevaro_communication-2.9.1.tar.gz": {
+    "api_url": "https://api.github.com/repos/zeevaro/zeevaro-communication/releases/assets/983122596",
+    "file_type": "sdist",
+    "filename": "zeevaro_communication-2.9.1.tar.gz",
+    "requires_python": ">=3.12",
+    "sha256": "47598fab2d21b00e46099f188b6353bbdaa632dad71e6d9f35cbabf8796890fe",
+    "url": "https://github.com/zeevaro/zeevaro-communication/releases/download/v2.9.1/zeevaro_communication-2.9.1.tar.gz",
+    "version": "2.9.1"
   }
 }
